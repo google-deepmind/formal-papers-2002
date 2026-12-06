@@ -1,0 +1,82 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "dombi-additive-properties-certain-sets-2002"
+  description: "Lean 4 formalization of Gergely Dombi, \"Additive properties of certain sets\" (Acta Arith. 103.2 (2002), 137-146), covering eventual monotonicity of k-fold representations of the Rudin-Shapiro set for k > 4 (Theorem 1), the Thue-Morse partition with equal R2 representation functions (Lemma 1 and Theorem 2), Sárközy's question for R1, and the L2 representation distances."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Additive properties of certain sets"
+    authors:
+      - "Gergely Dombi"
+    id: "dombi-additive-properties-certain-sets-2002"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 2002
+    url: "https://doi.org/10.4064/aa103-2-3"
+    source_category: "journals"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-papers"
+    relationship: "builds-on"
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+
+classification:
+  msc2020:
+    - "11B34"
+    - "11B83"
+    - "11B85"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  scope: "All proved theorems, lemmas, and computations in Sections 1-4 of Dombi (2002): Theorem 1 (Rudin-Shapiro set density 1/2 and eventual strict monotonicity of r(k, A, n) for k > 4), Sárközy's question for R1, Lemma 1 (parity-resolved repair plus counterexample to literal exclusive-or), Theorem 2 (Thue-Morse partition with equal R2 counts), and Section 4 L2 representation distances for the Thue-Morse sets."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+    - declaration: "Papers.dombi_additive_properties_certain_sets_2002.theorem1"
+      file: "Papers/dombi_additive_properties_certain_sets_2002/RudinShapiro.lean"
+      sorry_count: 0
+    - declaration: "Papers.dombi_additive_properties_certain_sets_2002.theorem1_rsSet"
+      file: "Papers/dombi_additive_properties_certain_sets_2002/RudinShapiro.lean"
+      sorry_count: 0
+    - declaration: "Papers.dombi_additive_properties_certain_sets_2002.rsSet_hasNaturalDensity"
+      file: "Papers/dombi_additive_properties_certain_sets_2002/Defs.lean"
+      sorry_count: 0
+    - declaration: "Papers.dombi_additive_properties_certain_sets_2002.sarkozy_case_one_impossible"
+      file: "Papers/dombi_additive_properties_certain_sets_2002/Defs.lean"
+      sorry_count: 0
+    - declaration: "Papers.dombi_additive_properties_certain_sets_2002.lemma1"
+      file: "Papers/dombi_additive_properties_certain_sets_2002/Defs.lean"
+      sorry_count: 0
+    - declaration: "Papers.dombi_additive_properties_certain_sets_2002.theorem2"
+      file: "Papers/dombi_additive_properties_certain_sets_2002/Defs.lean"
+      sorry_count: 0
+    - declaration: "Papers.dombi_additive_properties_certain_sets_2002.l2RepDist_R2_tmSets"
+      file: "Papers/dombi_additive_properties_certain_sets_2002/Defs.lean"
+      sorry_count: 0
+    - declaration: "Papers.dombi_additive_properties_certain_sets_2002.l2RepDist_R1_tmSets"
+      file: "Papers/dombi_additive_properties_certain_sets_2002/Defs.lean"
+      sorry_count: 0
+    - declaration: "Papers.dombi_additive_properties_certain_sets_2002.l2RepDist_R3_tmSets"
+      file: "Papers/dombi_additive_properties_certain_sets_2002/Defs.lean"
+      sorry_count: 0
+
+review:
+  status: "agent-reviewed"

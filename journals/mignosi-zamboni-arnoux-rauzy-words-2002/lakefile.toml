@@ -1,0 +1,30 @@
+name = "mignosi-zamboni-arnoux-rauzy-words-2002"
+defaultTargets = ["Papers_mignosi_zamboni_arnoux_rauzy_words_2002"]
+platformIndependent = true
+enableArtifactCache = true
+restoreAllArtifacts = true
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+warn.sorry = true
+warningAsError = true
+weak.linter.flexible = true
+weak.linter.mathlibStandardSet = true
+weak.linter.sorryStatement = true
+weak.linter.structurePropField = true
+weak.linter.style.header = false
+weak.linter.style.longFile = 1500
+weak.linter.style.longFileDefValue = 1500
+
+[[require]]
+name = "PaperLib"
+git = "https://github.com/google-deepmind/formal-papers"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "Papers_mignosi_zamboni_arnoux_rauzy_words_2002"
+roots = []
+globs = ["Papers.mignosi_zamboni_arnoux_rauzy_words_2002.+"]
