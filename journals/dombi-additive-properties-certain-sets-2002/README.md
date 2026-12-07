@@ -1,5 +1,7 @@
 # Additive properties of certain sets (Dombi, 2002)
 
+> This formalization is of the published version of the paper — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then, e.g. in a subsequent revision or extended publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 Lean 4 formalization of Gergely Dombi, *"Additive properties of certain sets"*, *Acta Arithmetica* 103.2 (2002), 137–146. All definitions, lemmas, and theorems are formalized `sorry`-free under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`), with zero custom axioms and zero `megatheorem` dependencies.
 
 ## Source & Attribution

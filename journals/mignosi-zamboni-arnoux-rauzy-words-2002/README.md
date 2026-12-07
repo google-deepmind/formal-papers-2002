@@ -1,5 +1,7 @@
 # Formalization of `mignosi-zamboni-arnoux-rauzy-words-2002`
 
+> This formalization is of the published version of the paper — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then, e.g. in a subsequent revision or extended publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 Lean 4 formalization of Filippo Mignosi and Luca Q. Zamboni, *"On the number of Arnoux--Rauzy words"*, Acta Arithmetica **101.2** (2002), 121--129 (<https://doi.org/10.4064/aa101-2-4>).
 
 ## Source & Attribution
